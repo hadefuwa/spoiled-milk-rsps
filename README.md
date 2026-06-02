@@ -2,10 +2,14 @@
 
 Welcome to my take on RuneScape Classic.
 
+<img width="521" height="385" alt="image" src="https://github.com/user-attachments/assets/c79b5321-cfd1-47c4-a36b-87be15a6f1e6" />
+
 I am calling it **Spoiled Milk Edition**, mostly because absolutely nothing has
 been preserved. I tinkered with just about everything, a lot of which was
 probably unnecessary, and the name gives people who hate it an easy joke to
 make. That seems fair.
+
+<img width="1017" height="644" alt="image" src="https://github.com/user-attachments/assets/cf9f416e-e90c-44a8-a14f-662a90cecd62" />
 
 This is still RuneScape Classic at its foundation, but it is not trying to be a
 museum piece. Skills have been overhauled, new skills have been added, some
